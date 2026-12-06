@@ -11,6 +11,7 @@ export default function AdminSidebar() {
       <nav className="space-y-2">
         {[
           { icon: <LayoutDashboardIcon />, label: "Dashboard", url: "/admin/dashboard" },
+          { icon: <LayoutDashboardIcon />, label: "Category", url: "/admin/category" },
           { icon: <LayoutDashboardIcon />, label: "Portfolio", url: "/admin/portfolio" },
           { icon: <LayoutDashboardIcon />, label: "Blog" },
           { icon: <LayoutDashboardIcon />, label: "Enquiry" }

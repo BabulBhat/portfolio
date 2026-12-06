@@ -20,7 +20,7 @@ const LoginModel = mongoose.Schema(
 
   },
   {
-    timestamp: true,
+    timestamps: true,
   },
 );
 

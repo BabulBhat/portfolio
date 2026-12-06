@@ -15,62 +15,69 @@ export async function POST(req) {
   if (payload.login) {
     // When Login
     const credentials = await LoginSchema.findOne({
-      username: payload.username
+      username: payload.username,
     });
 
     if (!credentials) {
       success = false;
       return NextResponse.json(
         { message: "Invalid Username or Password", success },
-        { status: 401 }
+        { status: 401 },
       );
     }
 
-    const isMatch = await bcrypt.compare(payload.password, credentials.password);
+    const isMatch = await bcrypt.compare(
+      payload.password,
+      credentials.password,
+    );
     if (!isMatch) {
       success = false;
       return NextResponse.json(
         { message: "Invalid Username or Password", success },
-        { status: 401 }
-        
+        { status: 401 },
       );
     }
 
     if (credentials) {
       let username = credentials.username;
-      token = await new SignJWT({ username }).setProtectedHeader({ alg: 'HS256' }).setExpirationTime('2d').sign(SECRET);
+      token = await new SignJWT({ username })
+        .setProtectedHeader({ alg: "HS256" })
+        .setExpirationTime("2d")
+        .sign(SECRET);
       if (token) {
-        success = true
+        success = true;
       }
     }
-
-  }
-  else {
+  } else {
     // When Register
     const exsitingUser = await LoginSchema.findOne({
-      username: payload.username
-    })
+      username: payload.username,
+    });
     if (exsitingUser) {
       success = false;
-      return NextResponse.json({ error: "Username Already Used.", success }, { status: 409 })
+      return NextResponse.json(
+        { error: "Username Already Used.", success },
+        { status: 409 },
+      );
     }
 
-    const hashedPassword = await bcrypt.hash(payload.password, 12)
+    const hashedPassword = await bcrypt.hash(payload.password, 12);
     const reg = new LoginSchema({
       name: payload.name,
       username: payload.username,
-      password: hashedPassword
+      password: hashedPassword,
     });
     const result = await reg.save();
     let username = result.username;
 
-    token = await new SignJWT({ username }).setProtectedHeader({ alg: 'HS256' }).setExpirationTime('2d').sign(SECRET);
+    token = await new SignJWT({ username })
+      .setProtectedHeader({ alg: "HS256" })
+      .setExpirationTime("2d")
+      .sign(SECRET);
     if (token) {
-      success = true
+      success = true;
     }
   }
-
-
 
   return NextResponse.json({ success, token });
 }
