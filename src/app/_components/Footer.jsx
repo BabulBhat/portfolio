@@ -36,10 +36,7 @@ export default function Footer() {
                 />
 
               <p className="text-sm mb-10 mt-5 text-gray-600 dark:text-white">
-                Lorem ipsum dolor sit amet consectetur, adipisicing elit. Eius
-                explicabo ullam cupiditate quo sapiente repellat, similique
-                unde. Tenetur nostrum deserunt, explicabo alias illum in,
-                distinctio debitis officia eos commodi architecto!
+                Thanks for visiting my portfolio! I'm always excited to connect, collaborate, and explore new opportunities. 
               </p>
             </div>
           </div>

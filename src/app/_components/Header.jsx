@@ -66,7 +66,7 @@ export default function Header() {
             <ul className={`flex flex-col w-full min-h-[87px] lg:flex-row`}>
               <li className="">
                 <Link
-                  href=""
+                  href="#home"
                   className="min-h-[87px] py-4 px-[30px] uppercase font-semibold text-xl block flex items-center justify-start lg:text-sm lg:justify-center"
                 >
                   Ho<span className="textRed">me</span>
@@ -74,7 +74,7 @@ export default function Header() {
               </li>
               <li className="">
                 <Link
-                  href=""
+                  href="#about"
                   className="min-h-[87px] py-4 px-[30px] uppercase font-semibold text-xl block flex items-center justify-start lg:text-sm lg:justify-center"
                 >
                   Abo<span className="textRed">ut</span>
@@ -82,7 +82,7 @@ export default function Header() {
               </li>
               <li className="">
                 <Link
-                  href=""
+                  href="#portfolio"
                   className="min-h-[87px] py-4 px-[30px] uppercase font-semibold text-xl block flex items-center justify-start lg:text-sm lg:justify-center"
                 >
                   Portfol<span className="textRed">io</span>
@@ -90,7 +90,7 @@ export default function Header() {
               </li>
               <li className="">
                 <Link
-                  href=""
+                  href="#testimonials"
                   className="min-h-[87px] py-4 px-[30px] uppercase font-semibold text-xl block flex items-center justify-start lg:text-sm lg:justify-center"
                 >
                   Testimonia<span className="textRed">ls</span>
@@ -98,16 +98,19 @@ export default function Header() {
               </li>
               <li className="">
                 <Link
-                  href=""
-                  className="min-h-[87px] py-4 px-[30px] uppercase font-semibold text-xl block flex items-center justify-start lg:text-sm lg:justify-center"
+                  href="#"
+                  className="group relative min-h-[87px] bg-gray-100 text-gray-300 py-4 px-[30px] uppercase font-semibold text-xl block flex items-center justify-start cursor-auto lg:text-sm lg:justify-center"
                 >
-                  Bl<span className="textRed">og</span>
+                  Bl<span className="text-gray-300">og</span>
+                  <div className="absolute top-full invisible opacity-0 group-hover:visible group-hover:opacity-100 transition-all duration-300">
+                    <span className="text-white text-[10px] bg-red-600 p-2 rounded-md">Coming Soon</span>
+                  </div>
                 </Link>
               </li>
             </ul>
             <div className="px-[30px]">
               <Link
-                href=""
+                href="#contact"
                 className="btn_One px-8 py-4 uppercase font-semibold text-md"
               >
                 <span>Contact</span>

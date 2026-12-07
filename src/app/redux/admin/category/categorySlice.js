@@ -67,7 +67,7 @@ const CategorySlice = createSlice({
       })
       .addCase(getcategory.fulfilled, (state, action) => {
         state.loading = false;
-        state.data = action.payload.data || action.payload;
+        state.data = action.payload.data ? action.payload : action.payload.data || action.payload;
       })
       .addCase(getcategory.rejected, (state, action) => {
         state.loading = false;

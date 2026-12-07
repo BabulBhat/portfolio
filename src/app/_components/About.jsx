@@ -13,7 +13,7 @@ import { useIsInView } from "../hooks/useIsInView";
 export default function About() {
   const { ref, isInView } = useIsInView();
   return (
-    <section className="about relative overflow-hidden">
+    <section className="about relative overflow-hidden" id="about">
       <div className="container mx-auto">
         <div className="grid grid-cols lg:grid-cols-2 gap-10">
           <div className="relative ">

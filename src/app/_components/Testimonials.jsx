@@ -26,28 +26,28 @@ export default function Testimonials() {
   const clientdata = [
     {
       paragraph:
-        "Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+        "Working with this developer was a great experience. The website was beautifully designed, responsive, and delivered with excellent attention to detail.",
       img: "/client.png",
       name: "Tressy Townley",
       designation: "CEO & MANAGER",
     },
     {
       paragraph:
-        "Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+        "Very professional and dedicated to the work. Communication was smooth, deadlines were respected, and the final result exceeded my expectations.",
       img: "/client2.png",
       name: "Micheal Townley",
       designation: "CEO & MANAGER",
     },
     {
       paragraph:
-        "Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+        "The website is clean, fast, and easy to navigate. The developer did an excellent job turning my ideas into a user-friendly digital experience.",
       img: "/client.png",
       name: "Micheal Townley",
       designation: "CEO & MANAGER",
     },
     {
       paragraph:
-        "Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+        "I really appreciate the effort put into making the website fully responsive. It works smoothly across desktop, tablet, and mobile devices.",
       img: "/client2.png",
       name: "Micheal Townley",
       designation: "CEO & MANAGER",
@@ -55,7 +55,7 @@ export default function Testimonials() {
   ];
   const { ref, isInView } = useIsInView();
   return (
-    <section className="testimonials relative">
+    <section className="testimonials relative" id="testimonials">
       <div className="container mx-auto">
         <div className="grid grid-cols-1 lg:grid-cols-3 gap-20">
           <motion.div
@@ -72,14 +72,7 @@ export default function Testimonials() {
               What Clients are Say
             </h3>
             <p className="mb-6">
-              I'm{" "}
-              <span className="textRed font-semibold text-2xl">
-                {" "}
-                Babul Kr. Bhat
-              </span>
-              , Indian based web designer and front‑end developer living in
-              London focused on crafting clean, creative and user‑friendly
-              experiences, I build beautiful and powerful websites and{" "}
+              Discover what clients and collaborators say about my work, creativity, and dedication. Their feedback reflects my commitment to delivering quality solutions and building lasting professional relationships.
             </p>
 
             <button className="btn_One px-5 py-4 uppercase font-semibold text-md">

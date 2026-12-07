@@ -73,7 +73,7 @@ export default function Contact() {
   };
 
   return (
-    <section className="contact">
+    <section className="contact" id="contact">
       <div className="container mx-auto">
         <h3 className="heading relative z-1 ">
           Contact <span className="textRed font-semibold">Us</span>

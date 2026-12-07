@@ -12,7 +12,7 @@ import { useIsInView } from "../hooks/useIsInView";
 export default function HeroSection() {
   const { ref, isInView } = useIsInView();
   return (
-    <section className="hero">
+    <section className="hero" id="home">
       <div className="container mx-auto">
         <div className="grid grid-cols lg:grid-cols-2 gap-10 items-center">
           <div className="w-full lg:max-w-[350px]">
@@ -37,9 +37,7 @@ export default function HeroSection() {
               transition={{ duration: 1.3 }}
               className="text-sm mt-4 leading-[1.3]"
             >
-              Nulla Lorem mollit cupidatat irure. Laborum magna nulla duis
-              ullamco cillum dolor. Voluptate exercitation incididunt aliquip
-              deserunt reprehenderit elit laborum.
+              I design and develop beautiful, responsive, and user-friendly digital experiences. With a passion for creativity and technology, I turn ideas into modern websites and intuitive interfaces that bring brands to life.
             </motion.p>
             <motion.div
               ref={ref}
@@ -56,7 +54,7 @@ export default function HeroSection() {
                   <span>
                     <FontAwesomeIcon
                       icon={faDownload}
-                      className="text-white w-5 mx-2 dark:text-black"
+                      className="text-white w-5  dark:text-black"
                     />
                     Resume
                   </span>

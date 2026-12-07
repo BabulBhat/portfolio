@@ -12,7 +12,13 @@ export default function Category() {
   const [cate, setCate] = useState({
     category: "",
   });
+
+  const [search, setSearch] = useState("");
   const dispatch = useDispatch();
+
+  useEffect(() => {
+    dispatch(getcategory());
+  }, [dispatch]);
 
   const handleChange = (e) => {
     const { name, value } = e.target;
@@ -33,23 +39,20 @@ export default function Category() {
         setCate({
           category: "",
         });
+        // Refresh category list
+        dispatch(getcategory());
       } else {
         toast.error("Failed");
       }
     }
   };
 
-  useEffect(() => {
-    dispatch(getcategory());
-  }, [dispatch]);
-
   const { data, loading, error } = useSelector((state) => state.CategorySlice);
 
-  const categories = [
-    { id: 1, name: "Electronics" },
-    { id: 2, name: "Fashion" },
-    { id: 3, name: "Accessories" },
-  ];
+  const filteredCategories = data?.alldata?.filter((item) => 
+    item.categoryname?.toLowerCase().includes(search.toLowerCase())
+  )
+
   return (
     <AdminLayout>
       <div className="bg-white p-6 rounded-xl border border-gray-100">
@@ -84,6 +87,8 @@ export default function Category() {
 
           <input
             type="text"
+            value={search}
+            onChange={(e)=> setSearch(e.target.value)}
             placeholder="Search category..."
             className="border border-gray-300 rounded-lg px-4 py-2 outline-none focus:border-red-500 focus:ring-2 focus:ring-red-100"
           />
@@ -100,13 +105,12 @@ export default function Category() {
             </thead>
 
             <tbody className="divide-y divide-gray-100">
-              {
-              loading ? (
+              {loading ? (
                 <tr>
                   <td>Loading Categories</td>
                 </tr>
-              ) : data?.alldata?.length > 0 ? (
-                data.alldata.map((item, index) => {
+              ) : filteredCategories?.length > 0 ? (
+                filteredCategories.map((item, index) => {
                   return (
                     <tr
                       key={item._id}

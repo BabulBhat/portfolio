@@ -49,7 +49,7 @@ export default function Portfolio() {
           .slice(0, 4);
   const {ref, isInView} = useIsInView()
   return (
-    <section className="portfolio">
+    <section className="portfolio" id="portfolio">
       <motion.div
         ref={ref}
         initial={{ opacity: 0, y: 50 }}
@@ -61,14 +61,7 @@ export default function Portfolio() {
             Portfol<span className="textRed font-semibold">io</span>
           </h3>
           <p className="max-w-250 text-left mr-auto mt-4 mb-6">
-            I'm{" "}
-            <span className="textRed font-semibold text-2xl">
-              {" "}
-              Babul Kr. Bhat
-            </span>
-            , Indian based web designer and front‑end developer living in London
-            focused on crafting clean, creative and user‑friendly experiences, I
-            build beautiful and powerful websites and android applications.
+            My technical skills include HTML, CSS, JavaScript, Bootstrap, Tailwind CSS, PHP, MySQL, Next.js, and MongoDB. I’m passionate about learning, problem-solving, and building impactful digital experiences.
           </p>
 
           <div className="grid grid-cols-12 lg:grid-cols-3 gap-5 mt-4">
