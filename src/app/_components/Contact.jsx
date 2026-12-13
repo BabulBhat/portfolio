@@ -53,10 +53,11 @@ export default function Contact() {
       const { fname, lname, email, phone, message } = alldata;
       if (fname === "" || email === "") {
         toast.error("Please * mark must be filled...");
+        setLoading(true);
       } else {
         const userdata = await dispatch(getContact(alldata)) 
         if (userdata.type = "contact/fulfilled") {
-          toast.success("Data Save Successfully");
+          toast.success("Send Successfully");
           setLoading(false);
           setalldata({
             fname: "",
@@ -155,17 +156,17 @@ export default function Contact() {
                     <input
                       type="text"
                       className="text-white"
-                      placeholder="Enter First Name"
+                      placeholder="Enter First Name *"
                       name="fname"
                       onChange={handleChange}
                       value={alldata.fname}
-                    />
+                    /> 
                   </div>
                   <div>
                     <input
                       type="text"
                       className="text-white"
-                      placeholder="Enter Last Name"
+                      placeholder="Enter Last Name *"
                       name="lname"
                       onChange={handleChange}
                       value={alldata.lname}
@@ -175,7 +176,7 @@ export default function Contact() {
                     <input
                       type="text"
                       className="text-white"
-                      placeholder="Enter Email"
+                      placeholder="Enter Email *"
                       name="email"
                       onChange={handleChange}
                       value={alldata.email}
@@ -185,7 +186,7 @@ export default function Contact() {
                     <input
                       type="number"
                       className="text-white"
-                      placeholder="Enter Phone No"
+                      placeholder="Enter Phone No *"
                       name="phone"
                       onChange={handleChange}
                       value={alldata.phone}
@@ -204,13 +205,13 @@ export default function Contact() {
                   <button
                     className="btn_One px-5 py-4 uppercase font-semibold text-md disabled:cursor-not-allowed disabled:opacity-60"
                     onClick={handleSave}
-                    // disabled={loading}
+                    disabled={loading}
                   >
-                    {/* {loading ? (
+                    {loading ? (
                       <span>Sending...</span>
-                    ) : ( */}
+                    ) : (
                     <span>Send Message</span>
-                    {/* )} */}
+                     )}
                   </button>
                 </div>
               </div>
