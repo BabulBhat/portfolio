@@ -79,9 +79,9 @@ export default function Portfolio() {
                     />
                   </div>
                   <div className="p-4">
-                    <h4 className="textRed font-semibold text-2xl uppercase mb-4">
+                    <h3 className="textRed font-semibold text-2xl uppercase mb-4">
                       {allitem.title}
-                    </h4>
+                    </h3>
                     <p className="text-md dark:text-black">
                       Amet minim mollit non deserunt Allamco est sit aliqua
                       dolor do amet sint. Velit officia consequat duis enim
@@ -92,9 +92,9 @@ export default function Portfolio() {
               ))}
               <div className="card bg-white drop-shadow-[3px_0px_7px_#00000038] rounded-xl overflow-hidden loadmore">
                 <div className="p-4 flex items-center justify-center h-full">
-                  <h4 className="textRed font-semibold text-2xl uppercase mb-4">
+                  <h3 className="textRed font-semibold text-2xl uppercase mb-4">
                     Load More...
-                  </h4>
+                  </h3>
                 </div>
               </div>
             </div>

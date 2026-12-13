@@ -132,9 +132,9 @@ export default function Testimonials() {
                               className="w-full h-auto"
                             />
                           </div>
-                          <h5 className="mt-4 font-bold text-md mb-1 dark:text-black">
+                          <h4 className="mt-4 font-bold text-md mb-1 dark:text-black">
                             {item.name}
-                          </h5>
+                          </h4>
                           <p className="text-sm text-gray-500 uppercase dark:text-gray-800">
                             {item.designation}
                           </p>
