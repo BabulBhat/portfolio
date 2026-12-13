@@ -2,4 +2,4 @@
 // export let connectToMongo = "mongodb+srv://bhatbabulnaity_db_user:KLOpMMEqTBXy3Z4S@cluster0.tkcnoyp.mongodb.net/portfolio?retryWrites=true&w=majority";
 
 
-export let connectToMongo = process.env.DBURL;
+export let connectToMongo = process.env.MONGODB_URI;
