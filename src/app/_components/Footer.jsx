@@ -43,9 +43,9 @@ export default function Footer() {
           <div className="col-span-4">
             <div className="grid grid-cols-1 md:grid-cols-3 gap-10 ">
               <div>
-                <h6 className="uppercase text-xl mb-5 font-semibold">
+                <h3 className="uppercase text-xl mb-5 font-semibold">
                   Quick Lin<span className="textRed">ks</span>
-                </h6>
+                </h3>
                 <ul>
                   <li>
                     <Link
@@ -90,9 +90,9 @@ export default function Footer() {
                 </ul>
               </div>
               <div>
-                <h6 className="uppercase text-xl mb-5 font-semibold">
+                <h3 className="uppercase text-xl mb-5 font-semibold">
                   RESOURC<span className="textRed">ES</span>
-                </h6>
+                </h3>
                 <ul>
                   <li>
                     <Link
@@ -137,9 +137,9 @@ export default function Footer() {
                 </ul>
               </div>
               <div>
-                <h6 className="uppercase text-xl mb-5 font-semibold">
+                <h3 className="uppercase text-xl mb-5 font-semibold">
                   DEVELOPE<span className="textRed">RS</span>
-                </h6>
+                </h3>
                 <ul>
                   <li>
                     <Link
