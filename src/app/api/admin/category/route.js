@@ -6,14 +6,14 @@ import { CategorySchema } from "@/app/lib/model/CategoryModel";
 const SECRET = new TextEncoder().encode(process.env.NEXT_JWT);
 
 export async function GET() {
-  await mongoose.connect(connectToMongo);
+  await connectToMongo();
   const alldata = await CategorySchema.find();
   return NextResponse.json({ alldata });
 }
 
 export async function POST(req) {
   const payload = await req.json();
-  await mongoose.connect(connectToMongo);
+  await connectToMongo();
   let success = false;
 
   const newData = new CategorySchema({

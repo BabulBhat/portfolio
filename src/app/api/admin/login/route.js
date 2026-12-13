@@ -9,7 +9,7 @@ const SECRET = new TextEncoder().encode(process.env.NEXT_JWT);
 
 export async function POST(req) {
   const payload = await req.json();
-  await mongoose.connect(connectToMongo);
+ await connectToMongo();
   let token = false;
   let success = false;
   if (payload.login) {
