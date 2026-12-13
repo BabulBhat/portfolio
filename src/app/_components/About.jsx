@@ -18,7 +18,7 @@ export default function About() {
         <div className="grid grid-cols lg:grid-cols-2 gap-10">
           <div className="relative ">
             <div>
-              <Image src={Aboutme} alt="About Me" className="w-full h-auto" />
+              <Image src={Aboutme} fetchPriority="high" alt="About Me" className="w-full h-auto" />
             </div>
             <div className="hidden lg:block absolute top-0 right-0">
               <Image
