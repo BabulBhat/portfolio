@@ -57,9 +57,9 @@ export default function Portfolio() {
         transition={{ duration: 2 }}
       >
         <div className="container mx-auto">
-          <h3 className="heading relative text-left z-1">
+          <h2 className="heading relative text-left z-1">
             Portfol<span className="textRed font-semibold">io</span>
-          </h3>
+          </h2>
           <p className="max-w-250 text-left mr-auto mt-4 mb-6">
             My technical skills include HTML, CSS, JavaScript, Bootstrap, Tailwind CSS, PHP, MySQL, Next.js, and MongoDB. I’m passionate about learning, problem-solving, and building impactful digital experiences.
           </p>

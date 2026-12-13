@@ -16,13 +16,10 @@ export default function HeroSection() {
       <div className="container mx-auto">
         <div className="grid grid-cols lg:grid-cols-2 gap-10 items-center">
           <div className="w-full lg:max-w-[350px]">
-            <h1 className="text-7xl font-bold w-full max-w-[291px] leading-[0.3]">
-              Hi! <span className="text-xl font-normal">I'am </span>
-              <span className="text-4xl">
-                Babul Kumar <span className="textRed">Bhat</span>
-              </span>
-              <br /> <span className="textRed text-4xl">Frontend Developer & UI/UX </span>
-              <span className="text-xl font-semibold uppercase"> Enthusiast</span>
+            <h1 className="text-7xl font-bold w-full max-w-[300px] leading-[0.3]">
+              Hi, <span className="text-xl font-normal">I'm </span>
+                <span className="text-4xl textRed">Babul</span>
+              <br /> <span className="textRed text-3xl">Frontend Developer</span> <br />
             </h1>
             <p className="text-sm mt-4 leading-[1.3]">
               I build responsive, accessible and user-friendly web applications using modern web technologies.
@@ -64,7 +61,7 @@ export default function HeroSection() {
                 alt="Hero Shape"
                 width={200}
                 height={200}
-                
+
               />
             </motion.div>
             <div className="absolute top-[15%] left-0 z-[-1]">

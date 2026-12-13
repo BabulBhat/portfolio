@@ -52,7 +52,7 @@ export default function Skill() {
     <section className="skill relative">
       <div className="container mx-auto overflow-hidden">
         <div>
-          <motion.h3
+          <motion.h2
             ref={ref}
             initial={{ opacity: 0, y: 50 }}
             animate={isInView ? { opacity: 1, y: 0 } : { opacity: 0, y: 50 }}
@@ -63,7 +63,7 @@ export default function Skill() {
             <div className="absolute top-0 right-[30%] translate-[-5%_-30%] z-[-2]">
               <Image src={SkillShape} alt="Skills Shape" />
             </div>
-          </motion.h3>
+          </motion.h2>
           <motion.p
             ref={ref}
             initial={{ opacity: 0, y: 50 }}

@@ -75,9 +75,9 @@ export default function Contact() {
   return (
     <section className="contact" id="contact">
       <div className="container mx-auto">
-        <h3 className="heading relative z-1 ">
+        <h2 className="heading relative z-1 ">
           Contact <span className="textRed font-semibold">Us</span>
-        </h3>
+        </h2>
       </div>
       <div className="contactForm">
         <div className="container mx-auto relative">
@@ -129,18 +129,21 @@ export default function Contact() {
                   <Link
                     href={"#"}
                     className="bg-white drop-shadow-[0px_1px_1px_#111] rounded-full w-10 h-10 flex items-center justify-center text-xl mr-2 transition-transform duration-300 dark:bg-black dark:text-white hover:drop-shadow-[0px_3px_2px_#111]"
+                    aria-label="Facebook Link"
                   >
                     <FontAwesomeIcon icon={faFacebook} />
                   </Link>
                   <Link
                     href={"#"}
                     className="bg-white drop-shadow-[0px_1px_1px_#111] rounded-full w-10 h-10 flex items-center justify-center text-xl mr-2 transition-transform duration-300 dark:bg-black dark:text-white hover:drop-shadow-[0px_3px_2px_#111]"
+                    aria-label="X Link"
                   >
                     <FontAwesomeIcon icon={faX} />
                   </Link>
                   <Link
                     href={"#"}
                     className="bg-white drop-shadow-[0px_1px_1px_#111] rounded-full w-10 h-10 flex items-center justify-center text-xl mr-2 transition-transform duration-300 dark:bg-black dark:text-white hover:drop-shadow-[0px_3px_2px_#111]"
+                    aria-label="Instagram Link"
                   >
                     <FontAwesomeIcon icon={faInstagram} />
                   </Link>

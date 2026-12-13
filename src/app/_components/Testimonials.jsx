@@ -65,9 +65,9 @@ export default function Testimonials() {
             transition={{ duration: 2 }}
             className="col-span-1"
           >
-            <h3 className="heading relative text-left z-1 mb-4">
+            <h2 className="heading relative text-left z-1 mb-4">
               Testimonia<span className="textRed font-semibold">ls</span>
-            </h3>
+            </h2>
             <h3 className="mb-4 font-semibold text-2xl">
               What Clients are Say
             </h3>

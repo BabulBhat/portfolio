@@ -43,9 +43,9 @@ export default function About() {
             </div>
           </div>
           <div className="aboutME">
-            <h3 className="heading">
+            <h2 className="heading">
               About Me
-            </h3>
+            </h2>
             <motion.p
               ref={ref}
               initial={{ opacity: 0, y: 50 }}
