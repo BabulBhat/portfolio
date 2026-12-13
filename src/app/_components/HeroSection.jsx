@@ -1,5 +1,6 @@
 "use client";
 import Image from "next/image";
+import { motion } from "framer-motion";
 import HeroImage from "../../../public/HeroImage.png";
 import HeroLine from "../../../public/LineHero.svg";
 import HeroShapeOne from "../../../public/Hero_Shape1.png";
@@ -53,13 +54,19 @@ export default function HeroSection() {
           </div>
           <div className="relative">
             <Image src={HeroImage} alt="Hero" className="w-full h-auto" fetchPriority="high"/>
-            <div className=" absolute top-[15%] right-0 ">
+            <motion.div
+              animate={{ rotate: 360 }}
+              transition={{ duration: 8, ease: "linear", repeat: Infinity }}
+              className=" absolute top-[15%] right-0 "
+            >
               <Image
                 src={HeroShapeOne}
                 alt="Hero Shape"
-                className="w-full h-auto"
+                width={200}
+                height={200}
+                
               />
-            </div>
+            </motion.div>
             <div className="absolute top-[15%] left-0 z-[-1]">
               <Image
                 src={HeroShapeTwo}

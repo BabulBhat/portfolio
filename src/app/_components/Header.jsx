@@ -99,11 +99,11 @@ export default function Header() {
               <li className="">
                 <Link
                   href="#"
-                  className="group relative min-h-[87px] bg-gray-100 text-gray-300 py-4 px-[30px] uppercase font-semibold text-xl block flex items-center justify-start cursor-auto lg:text-sm lg:justify-center"
+                  className="group relative min-h-[87px] text-gray-300 py-4 px-[30px] uppercase font-semibold text-xl block flex items-center justify-start cursor-auto lg:text-sm lg:justify-center"
                 >
                   Blog
                   <div className="absolute top-full invisible opacity-0 group-hover:visible group-hover:opacity-100 transition-all duration-300">
-                    <span className="text-white text-[10px] bg-red-600 p-2 rounded-md">Coming Soon</span>
+                    <span className="text-white text-[10px] bg-red-800 p-2 rounded-md">Coming Soon</span>
                   </div>
                 </Link>
               </li>
