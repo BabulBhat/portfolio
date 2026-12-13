@@ -16,25 +16,19 @@ export default function HeroSection() {
         <div className="grid grid-cols lg:grid-cols-2 gap-10 items-center">
           <div className="w-full lg:max-w-[350px]">
             <h1 className="text-7xl font-bold w-full max-w-[291px] leading-[0.3]">
-              Hi! <span className="text-xl font-normal">Dear, I am </span>
+              Hi! <span className="text-xl font-normal">I'am </span>
               <span className="text-4xl">
                 Babul Kumar <span className="textRed">Bhat</span>
               </span>
-              <br /> <span className="textRed text-4xl">UI/UX</span>
-              <span className="text-xl font-semibold uppercase"> Designer</span>
+              <br /> <span className="textRed text-4xl">Frontend Developer & UI/UX </span>
+              <span className="text-xl font-semibold uppercase"> Enthusiast</span>
             </h1>
             <p className="text-sm mt-4 leading-[1.3]">
-              I design and develop beautiful, responsive, and user-friendly digital experiences. With a passion for creativity and technology, I turn ideas into modern websites and intuitive interfaces that bring brands to life.
+              I build responsive, accessible and user-friendly web applications using modern web technologies.
             </p>
-            <div
-              ref={ref}
-              initial={{ opacity: 0, y: 100 }}
-              animate={isInView ? { opacity: 1, y: 0 } : { opactiy: 0, y: 100 }}
-              transition={{ duration: 1.6 }}
-              className="mt-4 block sm:flex items-center jusitfy-start gap-5"
-            >
+            <div className="mt-4 block sm:flex items-center jusitfy-start gap-5">
               <button className="btn_One px-5 py-4 uppercase font-semibold text-md mb-4 sm:mb-0">
-                <span>See Portfolio</span>
+                View Project
               </button>
               <button className="btn_Two px-5 py-4 uppercase font-semibold text-md">
                 <div className="flex items-center justify-start">
@@ -58,7 +52,7 @@ export default function HeroSection() {
             </div>
           </div>
           <div className="relative">
-            <Image src={HeroImage} alt="Hero" className="w-full h-auto" />
+            <Image src={HeroImage} alt="Hero" className="w-full h-auto" fetchPriority="high"/>
             <div className=" absolute top-[15%] right-0 ">
               <Image
                 src={HeroShapeOne}
@@ -77,7 +71,7 @@ export default function HeroSection() {
               <div className="transform-[perspective(500px)_rotateY(60deg)_skewX(10deg)] md:transform-[perspective(700px)_rotateY(60deg)_skewX(10deg)] lg:md:transform-[perspective(500px)_rotateY(60deg)_skewX(10deg)]">
                 <div className="bg-white w-[90px] text-center drop-shadow-[1px_3px_5px_#00000054] rounded-md py-1">
                   <span className="block text-sm textRed font-bold leading-[1.2]">
-                    200+
+                    1+
                   </span>
                   <span className="block text-sm uppercase font-bold leading-[1.2] tracking-[-0.8px] dark:text-black">
                     Project

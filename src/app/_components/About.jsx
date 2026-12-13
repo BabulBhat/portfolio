@@ -44,7 +44,7 @@ export default function About() {
           </div>
           <div className="aboutME">
             <h3 className="heading">
-              About <span className="textRed font-semibold">Me</span>
+              About Me
             </h3>
             <motion.p
               ref={ref}
