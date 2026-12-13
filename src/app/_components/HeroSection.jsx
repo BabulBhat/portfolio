@@ -50,7 +50,7 @@ export default function HeroSection() {
             </div>
           </div>
           <div className="relative">
-            <Image src={HeroImage} alt="Hero" className="w-full h-auto" fetchPriority="high"/>
+            <Image src={HeroImage} alt="Hero" className="w-full h-auto" fetchPriority="high" loading="eager"/>
             <motion.div
               animate={{ rotate: 360 }}
               transition={{ duration: 8, ease: "linear", repeat: Infinity }}
