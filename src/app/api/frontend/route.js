@@ -4,7 +4,8 @@ import mongoose from "mongoose";
 import { NextResponse } from "next/server";
 
 export async function POST(req, res) {
-  await mongoose.connect(connectToMongo);
+  //await mongoose.connect(connectToMongo);
+   await connectToMongo();
   const payload = await req.json();
   let success = false;
   const newpayload = {
