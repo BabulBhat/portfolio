@@ -87,9 +87,9 @@ export default function Contact() {
                 <div className="bg-white text-2xl w-10 h-10 flex items-center justify-center rounded-full textRed mb-6 lg:w-25 lg:h-25 lg:text-5xl">
                   <FontAwesomeIcon icon={faLocationDot} />
                 </div>
-                <h5 className="text-white text-lg lg:text-2xl font-semibold mb-2">
+                <h3 className="text-white text-lg lg:text-2xl font-semibold mb-2">
                   Head Quarter
-                </h5>
+                </h3>
                 <p className="text-white text-sm">
                   123 Main Street, Kolkata, West Bengal 700001
                 </p>
@@ -98,18 +98,18 @@ export default function Contact() {
                 <div className="bg-white text-2xl w-10 h-10 flex items-center justify-center rounded-full textRed mb-6 lg:w-25 lg:h-25 lg:text-5xl">
                   <FontAwesomeIcon icon={faEnvelope} />
                 </div>
-                <h5 className="text-white text-lg lg:text-2xl font-semibold mb-2">
+                <h3 className="text-white text-lg lg:text-2xl font-semibold mb-2">
                   Email
-                </h5>
+                </h3>
                 <p className="text-white text-sm">info@mail.com</p>
               </div>
               <div className="contactCard flex items-center justify-center flex-col p-3 lg:p-6 rounded-md text-center">
                 <div className="bg-white text-2xl w-10 h-10 flex items-center justify-center rounded-full textRed mb-6 lg:w-25 lg:h-25 lg:text-5xl">
                   <FontAwesomeIcon icon={faLocationDot} />
                 </div>
-                <h5 className="text-white text-lg lg:text-2xl font-semibold mb-2">
+                <h3 className="text-white text-lg lg:text-2xl font-semibold mb-2">
                   24/7 Hours Available
-                </h5>
+                </h3>
                 <p className="text-white text-sm">033-1010252-555</p>
               </div>
             </div>
