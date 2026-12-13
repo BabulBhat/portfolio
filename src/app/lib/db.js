@@ -4,3 +4,4 @@
 import mongoose from "mongoose";
 
 export let connectToMongo = process.env.MONGODB_URI;
+
