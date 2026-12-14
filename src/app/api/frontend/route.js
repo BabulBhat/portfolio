@@ -1,4 +1,4 @@
-import  connectToMongo  from "@/app/lib/db";
+import { connectToMongo } from "@/app/lib/db";
 import { MessageSchema } from "@/app/lib/model/MessageModel";
 import mongoose from "mongoose";
 import { NextResponse } from "next/server";

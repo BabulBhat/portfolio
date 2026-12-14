@@ -5,25 +5,25 @@
 
 // export let connectToMongo = process.env.MONGODB_URI;
 
+
 import mongoose from "mongoose";
 
-const MONGODB_URI = process.env.MONGOURL;
-
-if (!MONGODB_URI) {
-  throw new Error("MONGODB_URI is missing in environment variables");
-}
-
 const connectToMongo = async () => {
-  try {
-    if (mongoose.connection.readyState === 1) {
-      return mongoose.connection;
-    }
+  const MONGODB_URI = process.env.MONGOURL;
 
-    return await mongoose.connect(MONGODB_URI);
-  } catch (error) {
-    console.error("MongoDB Connection Error:", error);
-    throw error;
+  if (!MONGODB_URI) {
+    throw new Error("MONGODB_URI is missing");
   }
+
+  if (mongoose.connection.readyState === 1) {
+    return mongoose.connection;
+  }
+
+  await mongoose.connect(MONGODB_URI);
+
+  console.log("MongoDB Connected");
+
+  return mongoose.connection;
 };
 
-export default connectToMongo;
+export { connectToMongo };
