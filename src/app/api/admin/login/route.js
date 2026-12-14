@@ -1,5 +1,5 @@
 import mongoose from "mongoose";
-import { connectToMongo } from "@/app/lib/db";
+import connectToMongo from "@/app/lib/db";
 import { LoginSchema } from "@/app/lib/model/LoginModel";
 import { NextResponse } from "next/server";
 import { SignJWT } from "jose";

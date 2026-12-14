@@ -1,7 +1,7 @@
 import mongoose from "mongoose";
-import { connectToMongo } from "@/app/lib/db";
 import { NextResponse } from "next/server";
 import { CategorySchema } from "@/app/lib/model/CategoryModel";
+import connectToMongo from "@/app/lib/db";
 
 const SECRET = new TextEncoder().encode(process.env.NEXT_JWT);
 
