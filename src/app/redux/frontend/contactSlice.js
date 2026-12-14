@@ -33,8 +33,6 @@ const contactSlice = createSlice({
                 state.loading = true
             })
             .addCase(getContact.fulfilled, (state, action) => {
-                console.log(action.payload);
-                
                 state.loading = false
                 state.data = action.payload
             })
