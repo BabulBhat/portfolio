@@ -1,7 +1,7 @@
 import { createAsyncThunk, createSlice } from "@reduxjs/toolkit";
 
 // Base Url from env file.
-const baseurl = process.env.NEXT_PUBLIC_API_URL;
+const baseurl = process.env.NEXT_PUBLIC_BASE_API_URL;
 export const addcategory = createAsyncThunk(
   "category",
   async (userdata, thunkApi) => {
