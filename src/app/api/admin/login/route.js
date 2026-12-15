@@ -1,5 +1,5 @@
 import mongoose from "mongoose";
-import {connectToMongo} from "@/app/lib/db";
+import { connectToMongo } from "@/app/lib/db";
 import { LoginSchema } from "@/app/lib/model/LoginModel";
 import { NextResponse } from "next/server";
 import { SignJWT } from "jose";
@@ -9,7 +9,7 @@ const SECRET = new TextEncoder().encode(process.env.NEXT_JWT);
 
 export async function POST(req) {
   const payload = await req.json();
- await connectToMongo();
+  await connectToMongo();
   let token = false;
   let success = false;
   if (payload.login) {

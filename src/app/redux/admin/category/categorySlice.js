@@ -37,6 +37,36 @@ export const getcategory = createAsyncThunk(
   },
 );
 
+export const updatecategory = createAsyncThunk(
+  "updatecategory",
+  async (userdata, thunkAPI) => {
+    console.log(userdata);
+    
+    try {
+      const res = await fetch(`${baseurl}/api/admin/category/${userdata.editId}`, {
+        method: "PUT",
+        headers: {
+          "Content-Type": "application/json",
+        },
+        body: JSON.stringify(userdata.category),
+      });
+
+      const result = await res.json();
+
+      if (!res.ok) {
+        return thunkAPI.rejectWithValue(
+          result.message || "Category Update Failed"
+        );
+      }
+
+      return result;
+
+    } catch (error) {
+      return thunkAPI.rejectWithValue(error.message);
+    }
+  }
+);
+
 const CategorySlice = createSlice({
   name: "Category",
   initialState: {
@@ -72,7 +102,19 @@ const CategorySlice = createSlice({
       .addCase(getcategory.rejected, (state, action) => {
         state.loading = false;
         state.error = action.payload;
-      });
+      })
+
+      // Update Cateogory
+      .addCase(updatecategory.pending, (state) => {
+        state.loading = true;
+      })
+      .addCase(updatecategory.fulfilled, (state, action) => {
+        state.loading = false;
+      })
+      .addCase(updatecategory.rejected, (state, action) => {
+        state.loading = false;
+        state.error = action.payload;
+      })
   },
 });
 

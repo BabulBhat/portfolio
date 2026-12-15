@@ -3,6 +3,7 @@ import AdminLayout from "@/app/_components/AdminLayout";
 import {
   addcategory,
   getcategory,
+  updatecategory,
 } from "@/app/redux/admin/category/categorySlice";
 import { useEffect, useState } from "react";
 import { useDispatch, useSelector } from "react-redux";
@@ -11,6 +12,7 @@ import { toast } from "sonner";
 export default function Category() {
   const [cate, setCate] = useState({
     category: "",
+    editId: "",
   });
 
   const [search, setSearch] = useState("");
@@ -33,25 +35,58 @@ export default function Category() {
     if (category == "") {
       toast.error("All Field Required.");
     } else {
-      const data = await dispatch(addcategory(cate));
-      if (data.payload.success !== false) {
-        toast.success("Category Save Successfully.");
-        setCate({
-          category: "",
-        });
-        // Refresh category list
-        dispatch(getcategory());
+      if (cate.editId) {
+        const result = await dispatch(updatecategory(cate));
+        if (result.payload.success !== false) {
+          toast.success("Category Update Successfully.");
+          setCate({
+            category: "",
+            editId: "",
+          });
+          // Refresh category list
+          dispatch(getcategory());
+        } else {
+          toast.error("Failed");
+        }
       } else {
-        toast.error("Failed");
+        const data = await dispatch(addcategory(cate));
+        if (data.payload.success !== false) {
+          toast.success("Category Save Successfully.");
+          setCate({
+            category: "",
+          });
+          // Refresh category list
+          dispatch(getcategory());
+        } else {
+          toast.error("Failed");
+        }
       }
     }
   };
 
+  // EDIT CATEGORY BY ID
+  const handleEdit = (item) => {
+    setCate({
+      category: item.categoryname,
+      editId: item._id,
+    });
+
+    window.scrollTo({
+      top: 0,
+      behavior: "smooth",
+    });
+  };
+
   const { data, loading, error } = useSelector((state) => state.CategorySlice);
 
-  const filteredCategories = data?.alldata?.filter((item) => 
-    item.categoryname?.toLowerCase().includes(search.toLowerCase())
-  )
+  const filteredCategories = data?.alldata?.filter((item) =>
+    item.categoryname?.toLowerCase().includes(search.toLowerCase()),
+  );
+
+  // Delete Category
+  const handleDel = (id) => {
+    console.log(id);
+  };
 
   return (
     <AdminLayout>
@@ -77,7 +112,7 @@ export default function Category() {
           className="w-full bg-red-600 hover:bg-red-700 text-white font-semibold py-3 rounded-lg shadow-sm transition-all duration-200 active:scale-[0.98]"
           onClick={handleSave}
         >
-          Save Category
+          {cate.editId ? "Update Category" : "Save Category"}
         </button>
       </div>
 
@@ -88,7 +123,7 @@ export default function Category() {
           <input
             type="text"
             value={search}
-            onChange={(e)=> setSearch(e.target.value)}
+            onChange={(e) => setSearch(e.target.value)}
             placeholder="Search category..."
             className="border border-gray-300 rounded-lg px-4 py-2 outline-none focus:border-red-500 focus:ring-2 focus:ring-red-100"
           />
@@ -124,11 +159,19 @@ export default function Category() {
 
                       <td className="px-6 py-4">
                         <div className="flex justify-center gap-2">
-                          <button className="bg-blue-500 hover:bg-blue-600 text-white px-3 py-2 rounded-md text-sm">
+                          <button
+                            className="bg-blue-500 hover:bg-blue-600 text-white px-3 py-2 rounded-md text-sm"
+                            onClick={() => handleEdit(item)}
+                          >
                             Edit
                           </button>
 
-                          <button className="bg-red-600 hover:bg-red-700 text-white px-3 py-2 rounded-md text-sm">
+                          <button
+                            className="bg-red-600 hover:bg-red-700 text-white px-3 py-2 rounded-md text-sm"
+                            onClick={() => {
+                              handleDel(item._id);
+                            }}
+                          >
                             Delete
                           </button>
                         </div>
